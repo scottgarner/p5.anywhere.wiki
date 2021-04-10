@@ -42,10 +42,10 @@ A "stretch" goal would be the creation of a community server hosted by The Proce
 
 ## Timeline
 
-I will dedicate ~1 day a week during the period of June 1, 2021 to August 31, 2021. Most of this time would be spent on live-streamed work and testing sessions.
+I will dedicate ~1 day a week during the period of June 1, 2021 to August 31, 2021. Most of this time will be spent on live-streamed work and testing sessions.
 
 ## Mentor Support, Resources & Funding
 
-I'd primarily use my mentor as a sounding board for features that would be most useful to the p5 community. I would also appreciate help setting up community testing and feedback sessions.
+I'd primarily use my mentor as a sounding board for features that will be most useful to the p5 community. I would also appreciate help setting up community testing and feedback sessions.
 
 A Processing-hosted community server would likely require additional funding to scale beyond a limited user base. It would be great to seek a partnership with one of the cloud providers (Amazon, Microsoft, Google) for hosting.
