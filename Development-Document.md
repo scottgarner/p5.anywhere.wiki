@@ -1,5 +1,3 @@
-# p5.anywhere Development Document 
-
 ## Process
 
 This project will consist of two (possibly three) high-level deliverables.

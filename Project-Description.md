@@ -1,5 +1,3 @@
-# p5.anywhere Project Description
-
 ## Overview
 
 I would like to create p5.anywhere, a client library with a matching server backend that will make it easy to create connected experiences between p5 sketches (and more) on any device.
