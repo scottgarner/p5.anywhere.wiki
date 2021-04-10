@@ -8,13 +8,11 @@ Example use cases include one-to-many scenarios (e.g. a performer sending data t
 
 ## Qualifications
 
-I have experience building tools for realtime connected systems in both academic and commercial contexts.
+I have experience building tools for realtime connected systems in both academic and commercial contexts. I also have experience working directly on Processing-related projects, including Hello Processing and Hello p5.js.
 
 During a residency at NYU's [Future Reality Lab](https://frl.nyu.edu/), I created a javascript-based client and server for their multi-user VR project, HoloJam. During this time, I also built a generic system for connected experiences called [Khoros](https://scottmadethis.net/interactive/khoros/), which would partially serve as the foundation of p5.anywhere.
 
 More recently, I created [Heat](https://scottmadethis.net/interactive/heat/), an extension for Twitch that allows audience members to directly interact with live video by clicking on the screen.
-
-I also have experience working directly on Processing-related projects, including Hello Processing and Hello p5.js.
 
 ## Priority Area
 
@@ -40,4 +38,4 @@ Further, these tools can also serve as a backend for other Processing Foundation
 
 This project is aimed primarily at an audience brand new to creative technology who are using p5 to take their first steps in that realm.
 
-While there are now a huge range of tools and platforms to create and host a server backend with relative ease, none of them quite offer the intuitive simplicity provided by Processing and p5. My fundamental aim here would be to simplify basic network communication to the level of calling ellipse().
+While there are now a huge range of tools and platforms to create and host a server backend with relative ease, none of them quite offer the intuitive simplicity provided by Processing and p5. My fundamental aim here will be to simplify basic network communication to the level of calling ellipse().

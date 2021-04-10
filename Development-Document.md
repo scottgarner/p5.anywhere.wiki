@@ -2,7 +2,7 @@
 
 This project will consist of two (possibly three) high-level deliverables.
 
-### Client library
+### Client Library
 
 The p5.anywhere library will essentially wrap the browser's inbuilt [websocket capabilities](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket), handling boilerplate requirements and providing additional functionality for the custom server backend. It will allow users to share text (including JSON) or binary data to any connected device within an assigned "namespace".
 
@@ -32,13 +32,13 @@ function onReceiveData(data) {
 
 ### Portable Server
 
-The p5.anywhere server will be a minimal node.js script that can be easily deployed to services like [Glitch](http://glitch.com/) or [Heroku](http://herokuapp.com/), ideally with a single click.
+The p5.anywhere server will be a minimal node.js script that can be easily deployed to services like [Glitch](http://glitch.com/) or [Heroku](http://herokuapp.com/), ideally with a single click. It will provided a "namespace" URL that will automatically relay messages to any other clients connected to the same address.
 
 This service will also support Processing with the [Processing WebSockets Library](https://github.com/alexandrainst/processing_websockets) and any other device or framework that supports websocket connections.
 
 ### Community Server
 
-A "stretch" goal would be the creation of a community server hosted by Processing to more easily get users up and running.
+A "stretch" goal would be the creation of a community server hosted by The Processing Foundation to more easily get users up and running.
 
 ## Timeline
 
