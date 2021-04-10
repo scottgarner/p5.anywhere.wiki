@@ -32,7 +32,7 @@ function onReceiveData(data) {
 
 ### Portable Server
 
-The p5.anywhere server will be a minimal node.js script that can be easily deployed to services like [Glitch](http://glitch.com/) or [Heroku](http://herokuapp.com/), ideally with a single click. It will provided a "namespace" URL that will automatically relay messages to any other clients connected to the same address.
+The p5.anywhere server will be a minimal node.js script that can be easily deployed to services like [Glitch](http://glitch.com/) or [Heroku](http://herokuapp.com/), ideally with a single click. It will provide a "namespace" URL that will automatically relay messages to any other clients connected to the same address.
 
 This service will also support Processing with the [Processing WebSockets Library](https://github.com/alexandrainst/processing_websockets) and any other device or framework that supports websocket connections.
 
