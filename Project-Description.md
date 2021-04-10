@@ -1,4 +1,6 @@
-# Overview
+# p5.anywhere Project Description
+
+## Overview
 
 I would like to create p5.anywhere, a client library with a matching server backend that will make it easy to create connected experiences between p5 sketches (and more) on any device.
 
@@ -6,7 +8,7 @@ The initial goal will be to create a portable server deployable with a single cl
 
 Example use cases include one-to-many scenarios (e.g. a performer sending data to audience devices), many-to-one scenarios, (e.g. an audience using phones to draw on a shared canvas) and many-to-many scenarios (e.g. a multi-user collaborative workspace for local and remote users).
 
-# Qualifications
+## Qualifications
 
 I have experience building tools for realtime connected systems in both academic and commercial contexts.
 
@@ -16,7 +18,7 @@ More recently, I created [Heat](https://scottmadethis.net/interactive/heat/), an
 
 I also have experience working directly on Processing-related projects, including Hello Processing and Hello p5.js.
 
-# Priority Area
+## Priority Area
 
 The priority area I'm choosing to address is "Accessiblity". In teaching various workshops over the years on creating connected experiences with tools like p5, the server/networking component has consistently been a major sticking point.
 
@@ -24,19 +26,19 @@ I believe this is partially because it requires a new domain of networking knowl
 
 I now make it a habit to develop a simple server setup for students to use before these sessions, but I've done this enough times that I believe I can create a more generic approach that will make it easy for anyone to prototype these kinds of connected setups with very little effort.
 
-# Expected Results
+## Expected Results
 
 At a minimum, this project will result in the creation of a p5.anywhere client library with an accompanying portable server.
 
 Additionally, I plan to livestream all work sessions and post the resulting videos to YouTube. These sessions will both serve as documentation of the development process as well as provide a live multi-user testbed for the tools as I work on them. 
 
-# Expanding Possibilities
+## Expanding Possibilities
 
 As described above, my hope is that p5.anywhere will lower the barrier to entry for creating connected experiences of many kinds. I feel this is especially important now given the major online shift for work and learning during the last year. 
 
 Further, these tools can also serve as a backend for other Processing Foundation projects. Imagine, for example, live-streamed teaching sessions in which the instructor can instantly push demo code to all of the student editors.
 
-# Addressing Needs
+## Addressing Needs
 
 This project is aimed primarily at an audience brand new to creative technology who are using p5 to take their first steps in that realm.
 
