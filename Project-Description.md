@@ -18,7 +18,7 @@ I also have experience working directly on Processing-related projects, includin
 
 ## Priority Area
 
-The priority area I'm choosing to address is "Accessiblity". In teaching various workshops over the years on creating connected experiences with tools like p5, the server/networking component has consistently been a major sticking point.
+The priority area I'm choosing to address is "Accessibility". In teaching various workshops over the years on creating connected experiences with tools like p5, the server/networking component has consistently been a major sticking point.
 
 I believe this is partially because it requires a new domain of networking knowledge that can be a bit overwhelming for beginners. It also opens up otherwise simple projects to all of the difficulties and concerns associated with creating and hosting custom server software.
 
@@ -28,7 +28,7 @@ I now make it a habit to develop a simple server setup for students to use befor
 
 At a minimum, this project will result in the creation of a p5.anywhere client library with an accompanying portable server.
 
-Additionally, I plan to livestream all work sessions and post the resulting videos to YouTube. These sessions will both serve as documentation of the development process as well as provide a live multi-user testbed for the tools as I work on them. 
+Additionally, I plan to stream all work sessions and post the resulting videos to YouTube. These sessions will both serve as documentation of the development process as well as provide a live multi-user testbed for the tools as I work on them. 
 
 ## Expanding Possibilities
 
